@@ -1,0 +1,50 @@
+<div class="page-wrapper">
+
+  <!-- HEADER -->
+  <header class="main-header">
+    <h1 class="main-title">
+      PETE <span>Multiverse</span>
+    </h1>
+  </header>
+
+  <!-- CONTENIDO -->
+  <div class="main-content">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <button class="sidebar-btn">Idioma</button>
+    </aside>
+
+    <!-- EPISODIOS -->
+    <section class="episodes-area">
+
+      <div class="episodes-grid">
+
+        <div class="episode-card"
+             *ngFor="let ep of episodes"
+             (click)="goToEpisode(ep.id)">
+
+          <!-- IMAGEN DE PORTADA PARA CADA EPISODIO -->
+          <img src="assets/portada.jpg" alt="Portada {{ ep.title }}" class="episode-thumb">
+
+          <h6>{{ ep.title }}</h6>
+        </div>
+
+      </div>
+
+      <div class="info-box">
+        <p>
+          ¡Este es un proyecto fan con fines de lucro!
+        </p>
+        <a class="read-link">★ Lee el Manga ★</a>
+      </div>
+
+    </section>
+  </div>
+
+  <!-- BOTÓN ADMIN -->
+  <button class="admin-button" (click)="goToAdminLogin()">
+    Admin
+  </button>
+
+</div>

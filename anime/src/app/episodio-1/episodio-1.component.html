@@ -1,0 +1,26 @@
+<div class="page-wrapper">
+
+  <!-- HEADER -->
+  <header class="main-header">
+    <h1 class="main-title">
+      PETE <span>Multiverse</span>
+    </h1>
+  </header>
+
+
+<div class="episode-container">
+  <h2>Episodio 1</h2>
+  <aside class="episode-sidebar">
+    <button class="btn btn-secondary" (click)="goHome()">🏠 Home</button>
+  </aside>
+
+  <div class="image-container">
+    <img [src]="imagenes[indice]" alt="Página del episodio">
+  </div>
+
+  <div class="controls">
+    <button (click)="prev()" [disabled]="indice === 0">⬅ Anterior</button>
+    <span>Página {{ indice + 1 }} / {{ imagenes.length }}</span>
+    <button (click)="next()" [disabled]="indice === imagenes.length - 1">Siguiente ➡</button>
+  </div>
+</div>

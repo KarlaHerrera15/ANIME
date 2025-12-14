@@ -1,0 +1,110 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #bcdcff;
+}
+
+/* HEADER */
+.main-header {
+  background: linear-gradient(90deg, #0a1d6d, #1e3fa3);
+  padding: 20px;
+  text-align: center;
+}
+
+.main-title {
+  font-size: 3.5rem;
+  font-weight: 900;
+  letter-spacing: 3px;
+  color: yellow;
+}
+
+.main-title span {
+  color: red;
+}
+
+/* LAYOUT */
+.main-content {
+  display: flex;
+  padding: 10px;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-btn {
+  background: linear-gradient(90deg, orange, red);
+  border: none;
+  padding: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* EPISODIOS */
+.episodes-area {
+  flex: 1;
+  padding: 10px;
+}
+
+.episodes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.episode-card {
+  background: #aab4ff;
+  border: 2px solid #6b6bff;
+  padding: 8px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.episode-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.episode-card:hover {
+  transform: scale(1.05);
+}
+
+/* INFO CENTRAL */
+.info-box {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.read-link {
+  color: green;
+  font-weight: bold;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+/* ADMIN */
+.admin-button {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: black;
+  color: white;
+  padding: 10px 20px;
+}
+.episode-pages {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.episode-page {
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}

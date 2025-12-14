@@ -1,0 +1,47 @@
+.episode-container {
+  text-align: center; /* Centra todo */
+  margin-top: 20px;
+}
+
+.image-container {
+  display: flex;
+  justify-content: center; /* Centra la imagen horizontalmente */
+  margin-bottom: 20px;
+}
+
+.image-container img {
+  max-width: 40%; /* Hace la imagen más pequeña */
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.controls {
+  display: flex;
+  justify-content: center; /* Centra los botones y el texto */
+  align-items: center;
+  gap: 15px; /* Espacio entre botones y texto */
+}
+
+button {
+  padding: 8px 16px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.episode-container {
+  text-align: center;
+  margin-top: 20px;
+  position: relative; /* Necesario para posicionar el aside */
+}
+
+.episode-sidebar {
+  position: absolute;
+  top: 20px;   /* desde arriba */
+  left: 20px;  /* desde la izquierda */
+}
+
+.episode-sidebar button {
+  padding: 8px 12px;
+  font-size: 14px;
+  cursor: pointer;
+}
